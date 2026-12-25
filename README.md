@@ -4,7 +4,7 @@
 
 An open-source CLI that translates DRM-free English EPUBs into Albanian EPUBs — context-aware at book scale, built as a proof of concept.
 
-**Status: shaping complete, no code yet.** The agreed shape lives in [docs/shaping.md](docs/shaping.md); canonical vocabulary is in [GLOSSARY.md](GLOSSARY.md); decisions with real trade-offs are recorded in [docs/adr/](docs/adr/).
+**Status: shaping complete, no code yet.** The agreed shape lives in [docs/shaping.md](docs/shaping.md); canonical vocabulary is in [GLOSSARY.md](GLOSSARY.md); decisions with real trade-offs are recorded in [docs/adr/](docs/adr/); what is deliberately still open for brainstormers is in [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md).
 
 ## The idea in brief
 
