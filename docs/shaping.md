@@ -1,10 +1,11 @@
-# Shaping — Albanian Book Translator
+# Shaping — S'ka Shqip
 
 Date: 2026-12-25
 Status: shape agreed, no code yet; stack and engine choices deliberately deferred.
 
 ## What it is
 
+- Named after the problem it solves: *s'ka shqip* ("there's no Albanian [edition]") becomes *ka* ("there is").
 - An open-source, personal-use CLI: a DRM-free English EPUB goes in, an Albanian EPUB comes out with the same structure.
 - English → Albanian only, for now.
 - Proof of concept, not a product: nothing is published or distributed, and it is not a hosted service — the only server-side piece is a small optional upload endpoint in v3.

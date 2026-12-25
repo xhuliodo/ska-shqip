@@ -1,4 +1,4 @@
-# Albanian Book Translator
+# S'ka Shqip
 
 Domain vocabulary for the book-translation tool and its quality loop. Definitions describe concepts only; implementation details do not belong here.
 

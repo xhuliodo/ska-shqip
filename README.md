@@ -1,4 +1,6 @@
-# Albanian Book Translator (working title)
+# S'ka Shqip
+
+> *"S'ka shqip"* — Albanian for "there's no Albanian [edition]": the answer readers get when they look for a book in their own language. This project exists to turn it into *"ka"* — "there is."
 
 An open-source CLI that translates DRM-free English EPUBs into Albanian EPUBs — context-aware at book scale, built as a proof of concept.
 
