@@ -13,6 +13,7 @@
 - What is the failure profile of local models (`translategemma:12b`, `qwen3:8b`, `qwen2.5:14b` via Ollama) on book-scale context: voice, glossary adherence, structured output, long chapters?
 - Local-first with frontier as benchmark — or hybrid per stage (small model for analysis/summaries, strong model for prose)? Is frontier a dev-only reference or a supported runtime path?
 - Are there local setups worth trying beyond Ollama's current pulls (MLX / llama.cpp, larger quantized models, translation-specialised models)?
+- **Fine-tune vs prompt:** is the long-term path a fine-tuned open model (LoRA/SFT/DPO) or prompting progressively better general models? Pretraining from scratch is assumed out of scope. If fine-tuning, what evidence from scorecards and preference tests would justify it, which stages would it own (terminology consistency, draft, prose), and what rights-cleared data would it need beyond the v3 preference records?
 - What context budget is realistic locally (brief + glossary + summaries + previous tail + current chapter), and what gets dropped first when it doesn't fit?
 
 ## Translation brief
